@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="weather-card">
+      <h1 id="main-heading">🌦️Weatherly</h1>
+
+      <div class="search-box">
+        <form onsubmit="checkWeather(event)">
+          <input type="text" placeholder="Enter city" id="data" />
+        </form>
+        <button>Search</button>
+      </div>
+
+      <div class="weather-info">
+        <h2 id="city"></h2>
+        <img src="" id="weathericon" />
+        <h1 id="temperature"></h1>
+        <p id="weatherType"></p>
+        <p id="humidity"></p>
+        <p id="wind"></p>
+      </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/axios@1.17.0/dist/axios.min.js"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>
