@@ -44,4 +44,5 @@ async function checkWeather(event) {
     msg.innerHTML =
       error.response.data.error.message || "Unknown error, please try again!";
   }
+  console.log("my app")
 }
