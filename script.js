@@ -15,7 +15,7 @@ async function checkWeather(event) {
     msg.innerHTML = "";
 
     let temp = response.data.current.temp_c;
-    document.querySelector("#temperature").innerHTML = temp;
+    document.querySelector("#temperature").innerHTML = temp + "°C";
 
     document.querySelector("#humidity").innerHTML =
       "Humidity : " + response.data.current.humidity + "%" + " 💧";
@@ -44,5 +44,5 @@ async function checkWeather(event) {
     msg.innerHTML =
       error.response.data.error.message || "Unknown error, please try again!";
   }
-  console.log("my app")
+  
 }
